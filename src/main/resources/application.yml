@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/medicine_db
+
+security:
+  jwt:
+    secret: change-me-secret-change-me-secret-change-me-secret-change-me-secret
+    expiration-ms: 86400000
